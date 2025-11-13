@@ -1,1 +1,1 @@
-# Structuring-speech-using-MST
+# Structuring Speech Using MST
